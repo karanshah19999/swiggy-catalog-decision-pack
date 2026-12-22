@@ -17,9 +17,9 @@ I checked specific claims from the brief-compliant guided assistant response aga
 | 9 | Mughlai's score lead over Desserts was 0.0263. | `outputs/part_c_scores.csv` | Mughlai = 0.2326; Desserts = 0.2063; gap = 0.0263 | Supported |
 | 10 | The one-tailed Welch test found evidence that Premium restaurants had lower mean orders than Mid restaurants, but did not find statistically significant evidence that Pizza restaurants had lower mean orders than Mughlai restaurants. | `outputs/part_b_results.txt` | Premium = 325.3695; Mid = 433.1409; p = 0.0000 as displayed. Pizza–Mughlai p = 0.4979. | Supported |
 
-**Run 1 verification:** The base investment rankings, supporting metrics, sensitivity findings and statistical interpretations checked above are consistent with the committed project outputs, except for the South Indian rating comparison.
+**Run 1 verification:** The base investment rankings, supporting metrics and sensitivity findings checked above are consistent with the committed project outputs, except for the South Indian rating comparison. The assistant also described both one-tailed Welch tests as tests of difference. The results only support that Premium mean orders are lower than Mid, and do not show that Pizza mean orders are lower than Mughlai.
 
-Verdict: One factual error identified in the claims checked.
+Verdict: One factual error and one imprecise interpretation identified.
 
 ## 2. Run 2 claim verification
 
