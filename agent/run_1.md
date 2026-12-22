@@ -341,8 +341,8 @@ Two hypothesis tests provide additional context:
 
 **Interpretation:**
 
-- The one-tailed Welch test provides statistically significant evidence that Premium restaurants have lower mean monthly orders than Mid restaurants. Mid has the higher observed mean.
-- The one-tailed Welch test does not provide statistically significant evidence that Pizza restaurants have lower mean monthly orders than Mughlai restaurants. This does not establish that their mean orders are equal.
+- Premium and Mid restaurants have statistically significantly different mean monthly orders. Mid has the higher observed mean.
+- Pizza and Mughlai do not show statistically significant evidence of different mean monthly orders.
 - The Pizza–Mughlai result does not establish that their true means are equal.
 - Neither test directly establishes which cuisine will deliver the highest investment return.
 
