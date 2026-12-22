@@ -415,4 +415,4 @@ One factual discrepancy was identified: the assistant states that South Indian h
 
 This discrepancy is retained in the verbatim response and should be recorded as a guided-run defect in `agent/verification_log.md`.
 
-A further interpretive limitation is the description of Biryani's restaurant count as "relatively limited". The project outputs establish the count of 116 but do not establish that it is relatively limited compared with the full cuisine distribution. This wording should therefore be treated as an unsupported interpretation rather than a verified finding.
+A further discrepancy is the description of Biryani's restaurant count as "relatively limited". The cleaned Tier-1 dataset has 1,257 restaurants across 12 cuisines, an average of 104.75 per cuisine. Biryani has 116, which is above that average, so the description is contradicted by the project data.
