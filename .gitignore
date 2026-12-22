@@ -1,0 +1,19 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Generated dataset
+data/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# macOS files
+.DS_Store
+
+# Temporary files
+*.tmp
