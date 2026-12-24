@@ -8,6 +8,10 @@ All figures come from the project's synthetic dataset and committed output files
 
 ---
 
+## Common visual design conventions
+
+All three charts will use a consistent, colour-blind-friendly palette with sufficient contrast. Hue will be used to distinguish categories, while saturation (light to dark) will represent ordered magnitude only where applicable. Binary values will use two distinct colours rather than a continuous gradient. No rainbow colour schemes will be used. Colour will reinforce the data rather than replace labels or numerical values.
+
 ## Chart 1 — Cuisine demand and quality relationship
 
 **Question answered:** Do cuisines with higher average monthly orders per restaurant also tend to have higher average ratings?
@@ -20,7 +24,7 @@ All figures come from the project's synthetic dataset and committed output files
 - **Marks:** Each point represents one cuisine.
 - **Baseline:** Include zero reference lines on both axes. Zero represents the overall average for each standardised measure. This helps readers distinguish cuisines above and below the average.
 - **Lie factor:** Keep both axes linear and show the full data range. Do not truncate the axes or exaggerate the apparent relationship.
-- **Colour:** Use a neutral colour for the cuisine points by default. Highlight the three base investment recommendations in one consistent accent colour. Label all 12 points directly where practical so readers do not need to rely on a multi-colour legend.
+- **Colour:** Use one neutral colour for all cuisine points and a single consistent accent hue to highlight the three base investment recommendations. Use hue only to distinguish meaningful categories, not to assign arbitrary colours to individual cuisines. If saturation is used to indicate an ordered magnitude, such as investment score, use a light-to-dark progression within the same hue. Use a colour-blind-friendly palette with sufficient contrast. Avoid rainbow colour schemes. Label all 12 points directly where practical.
 
 ### Table of values
 
@@ -55,7 +59,7 @@ All figures come from the project's synthetic dataset and committed output files
 - **Sorting:** Descending order of investment score.
 - **Baseline:** Zero baseline. Positive and negative scores must both be visible because zero separates cuisines with positive and negative model scores.
 - **Lie factor:** Show the complete range of scores, including negative values. Use a consistent linear scale and do not truncate the axis.
-- **Colour:** Use a neutral colour for all cuisine bars and one consistent accent colour for the three recommended cuisines. Keep the same highlight colour for Biryani, South Indian and Mughlai. Use direct labels where practical rather than assigning a different colour to every cuisine.
+- **Colour:** Use a neutral colour for all cuisine bars and one consistent accent hue to highlight the three recommended cuisines: Biryani, South Indian and Mughlai. Use saturation (light to dark) only if showing an ordered magnitude such as investment score; higher scores may use a stronger shade of the same hue. Do not use different hues for every cuisine. Ensure the palette is colour-blind-friendly, has sufficient contrast and does not use rainbow colours. Use direct labels where practical.
 
 ### Table of values
 
@@ -92,7 +96,7 @@ All figures come from the project's synthetic dataset and committed output files
 - **Cell values:** 1 means the cuisine appears in that scenario's top three; 0 means it does not.
 - **Baseline:** A conventional zero axis is not applicable because the chart displays binary membership rather than continuous measurements. Use a fixed 0–1 scale for all cells.
 - **Lie factor:** Keep the same 0–1 scale and colour intensity across every scenario. Do not change the selection threshold or colour scale between columns.
-- **Colour:** Use two clearly distinguishable, colour-blind-friendly colours to represent selected (1) and not selected (0). Apply the same colours consistently across all four scenarios.
+- **Colour:** Use a colour-blind-friendly, two-colour palette to distinguish selected (1) from not selected (0). Use hue to distinguish these two categories and keep the colours consistent across all four scenarios. Since the values are binary, saturation should not imply additional magnitude. Maintain sufficient contrast between the two states and avoid rainbow colour schemes.
 
 ### Table of values
 

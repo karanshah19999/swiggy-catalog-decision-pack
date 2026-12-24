@@ -14,7 +14,7 @@ The analysis uses a synthetic, single-month dataset, not actual Swiggy operating
 
 ### Resolution
 
-Prioritise **Biryani, South Indian and Mughlai** under the base investment model. Biryani ranks first with a score of **0.8050** and mean monthly orders of **590.35** across 116 restaurants. South Indian ranks second with a score of **0.3730**, while Mughlai ranks third at **0.2326**. Biryani is the only cuisine appearing in the top three across all four scoring scenarios.
+Prioritise **Biryani, South Indian and Mughlai** under the base investment model. Biryani ranks first with a score of **0.8050** and mean monthly orders of **590.3534** across 116 restaurants. South Indian ranks second with a score of **0.3730**, while Mughlai ranks third at **0.2326**. Biryani is the only cuisine appearing in the top three across all four scoring scenarios.
 
 South Indian is a conditional, demand-led recommendation, while Mughlai is a provisional, headroom-led recommendation. Neither is consistently selected across alternative weighting scenarios. The narrow score gap between Mughlai and Desserts, approximately 0.0263, makes the third recommendation particularly uncertain.
 
